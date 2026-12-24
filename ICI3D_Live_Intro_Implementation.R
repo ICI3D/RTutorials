@@ -28,6 +28,9 @@
 ## Note: We ended up with an SIRS model, based on this diagram
 ## https://github.com/dushoff/SIR_model_family/blob/master/outputs/sirs.three.pdf
 
+library(dplyr)
+library(tidyr)
+
 sirRates <- function(states, params){
 	with(as.list(c(states, params)), {
 		N <- S+I+R
