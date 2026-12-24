@@ -60,7 +60,7 @@ treatments <- c(rep("vacc", branchSize), rep("control", branchSize))
 ## This is something we can test later
 pop <- tibble(id = as.character(people)
 	, clinic = sample(clinics, people, replace=TRUE)
-	, treatment = sample(treatment)
+	, treatment = sample(treatments)
 )
 
 ## What is our outcome? What is baseline risk? How might treatment modify it?
